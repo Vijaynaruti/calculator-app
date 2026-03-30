@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+   
+   <div class="calculator" role="application" aria-label="Simple calculator">
+    <!-- give input an id and readonly to avoid mobile keyboard -->
+    <input id="inputBox" class="inputBox" type="text" placeholder="0" aria-label="Calculator display" readonly />
+    <div class="claculatot-btn-container">
+      
+     <div class="calculator-btn-rows">
+        <button class="operator">AC</button>
+         <button class="operator">DEL</button>
+          <button class="operator">%</button>
+           <button class="operator">/</button>
+      </div>  
+       <div class="calculator-btn-rows">
+        <button>7</button>
+         <button>8</button>
+          <button>9</button>
+           <button class="operator">*</button>
+      </div>  
+       <div class="calculator-btn-rows">
+        <button>4</button>
+         <button>5</button>
+          <button>6</button>
+           <button class="operator">-</button>
+      </div>  
+       <div class="calculator-btn-rows">
+        <button>1</button>
+         <button>2</button>
+          <button>3</button>
+           <button class="operator">+</button>
+      </div>  
+       <div class="calculator-btn-rows">
+        <button>00</button>
+         <button>0</button>
+          <button >.</button>
+           <button class="operator">=</button>
+      </div>  
+    </div>
+   </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
